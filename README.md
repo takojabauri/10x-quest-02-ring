@@ -1,6 +1,18 @@
-### 2. დაამატე Git-ში და ატვირთე
-თუ პირველი `commit` უკვე გააკეთე:
+# ქვესტი 02 — Ring
+
+JavaScript-ის საბაზისო სავარჯიშოები. 
+
+## ფაილები
+- `ring.js` — ქვესტის მთავარი სავარჯიშო
+- `boxes.js` — ცვლადები (`guildName`, `level`, `isOpen`), მნიშვნელობის შეცვლა და `typeof` შემოწმება
+- `types.js` — მონაცემთა ტიპების პრაქტიკა
+- `greet.js` — მისალმების/ტექსტის სავარჯიშო
+- `fix.js` — სინტაქსური და გაშვების შეცდომების გასწორება
+
+## გაშვება
 ```bash
-git add README.md
-git commit -m "Add README.md for ring quest"
-git push
+node ring.js
+node boxes.js
+node types.js
+node greet.js
+node fix.js
